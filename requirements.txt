@@ -1,0 +1,17 @@
+poppler-utils
+google-generativeai
+groq
+chromadb
+PyMuPDF
+sentence-transformers
+unstructured[all-docs]
+unstructured[inference-engine]
+langchain
+reportlab
+beautifulsoup4
+pillow
+uuid
+streamlit
+langchain-community
+ollama
+python-dotenv
